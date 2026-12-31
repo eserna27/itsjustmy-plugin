@@ -5,6 +5,8 @@ description: Write and manage posts on itsjustmy.blog from the terminal with the
 
 # itsjustmy CLI
 
+To operate without a terminal, prefer the MCP skill `itsjustmy-mcp`. Keep `itsjustmy-cli` for the terminal and for uploading local images and covers from disk.
+
 `itsjustmy` is the command-line client for the itsjustmy.blog `/agent` API. It creates drafts, uploads images, edits the profile, and publishes only when the token allows it. This skill matches CLI 0.2.0. Docs: https://itsjustmy.blog/cli
 
 The CLI's own `--help` text is in Spanish. Run `itsjustmy help COMMAND` or `itsjustmy tree` to confirm flags in the installed version. Do not guess flags.

@@ -1,12 +1,12 @@
 {
   "name": "itsjustmy",
   "displayName": "itsjustmy.blog",
-  "version": "0.1.0",
-  "description": "Let your agent write drafts on itsjustmy.blog from the terminal with the itsjustmy CLI. Drafts by default; you decide when to publish.",
+  "version": "0.2.0",
+  "description": "Manage your itsjustmy.blog directly from your agent via the official MCP server (drafts, publishing, metrics, appearance, and profile), plus the optional CLI skill for local image uploads.",
   "author": {
     "name": "Emmanuel Serna"
   },
-  "homepage": "https://itsjustmy.blog/cli",
+  "homepage": "https://itsjustmy.blog/mcp",
   "repository": "https://github.com/eserna27/itsjustmy-plugin",
   "license": "MIT",
   "logo": "assets/logo.png",
@@ -14,6 +14,7 @@
     "itsjustmy",
     "blog",
     "blogging",
+    "mcp",
     "cli",
     "drafts",
     "markdown",
@@ -22,9 +23,21 @@
   "category": "productivity",
   "tags": [
     "blog",
+    "mcp",
     "cli",
     "writing",
     "drafts"
   ],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "ITSJUSTMY_TOKEN": {
+        "type": "string",
+        "title": "itsjustmy.blog agent token",
+        "description": "Agent token (starts with itsjustmy_) from Dashboard → Writers → Agent tokens, or `itsjustmy login`."
+      }
+    },
+    "required": ["ITSJUSTMY_TOKEN"]
+  }
 }

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "itsjustmy": {
+      "url": "https://itsjustmy.blog/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ITSJUSTMY_TOKEN}"
+      }
+    }
+  }
+}
